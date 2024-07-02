@@ -61,3 +61,7 @@ Start Run and type ‘msconfig’ to open the System Configuration.
 Let’s fire our [Process Hacker](https://processhacker.sourceforge.io/downloads.php) tool which can be helpful in monitoring and managing processes. We can see that in process hacker that the msconfig  runs with high IL process.
 
 ![image](https://github.com/Redfox-Secuirty/Windows-UAC-Bypass/assets/173128884/79e66740-a8da-4193-993c-fda805f381f2)
+
+If we are able to spawn a shell from msconfig then we will able to inherit the same level token as msconfig I.e., high IL token. We go to Tools tab. Click on Command Prompt and Launch it. 
+
+![image](https://github.com/Redfox-Secuirty/Windows-UAC-Bypass/assets/173128884/431ceda3-ebe7-419e-bb05-ea2b376242ca)
